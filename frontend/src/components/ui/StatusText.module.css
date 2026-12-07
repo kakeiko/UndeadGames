@@ -1,0 +1,16 @@
+.status {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+}
+
+.done {
+  color: var(--alive);
+}
+
+.platinum {
+  color: var(--gold);
+}

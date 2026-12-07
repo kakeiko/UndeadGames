@@ -1,0 +1,19 @@
+.avatar,
+.placeholder {
+  flex-shrink: 0;
+  clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 6px, 100% 100%, 6px 100%, 0 calc(100% - 6px));
+}
+
+.avatar {
+  object-fit: cover;
+}
+
+.placeholder {
+  display: grid;
+  place-items: center;
+  background: var(--stone-edge);
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1;
+}

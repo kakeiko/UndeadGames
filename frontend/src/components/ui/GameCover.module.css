@@ -1,0 +1,18 @@
+.cover,
+.fallback {
+  flex-shrink: 0;
+  background: var(--surface-2);
+}
+
+.cover {
+  object-fit: cover;
+}
+
+.fallback {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-md);
+  color: var(--text-faint);
+}

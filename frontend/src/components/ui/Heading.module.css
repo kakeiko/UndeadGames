@@ -1,0 +1,31 @@
+.heading {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+.hero {
+  font-size: var(--text-hero);
+  line-height: 0.92;
+  letter-spacing: -0.005em;
+}
+
+.xl {
+  font-size: var(--text-xl);
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+
+.lg {
+  font-size: var(--text-lg);
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+}
+
+.md {
+  font-size: var(--text-md);
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}

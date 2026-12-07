@@ -1,0 +1,29 @@
+.section {
+  margin-top: var(--space-12);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.muted {
+  font-size: var(--text-sm);
+  color: var(--text-faint);
+}
+
+.percent {
+  font-size: var(--text-md);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .toolbar > :last-child {
+    width: 100%;
+  }
+}

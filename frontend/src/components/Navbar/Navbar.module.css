@@ -1,0 +1,104 @@
+.header {
+  border-bottom: 1px solid var(--line);
+  background: rgba(18, 12, 14, 0.85);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: 64px;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.nav {
+  display: flex;
+  align-self: stretch;
+  gap: var(--space-6);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-md);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-faint);
+  border-bottom: 3px solid transparent;
+  padding-top: 3px;
+  white-space: nowrap;
+}
+
+.navItem:hover {
+  color: var(--text);
+}
+
+.navItem[aria-current="page"] {
+  color: var(--text);
+  border-bottom-color: var(--blood);
+}
+
+.userSection {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.userName {
+  font-weight: 600;
+}
+
+.userPoints {
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--gold);
+}
+
+@media (max-width: 720px) {
+  .bar {
+    flex-wrap: wrap;
+    gap: 0 var(--space-6);
+    padding-top: var(--space-3);
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    min-height: 44px;
+    gap: var(--space-4);
+  }
+
+  .navItem {
+    font-size: var(--text-base);
+  }
+
+  .userInfo {
+    display: none;
+  }
+}

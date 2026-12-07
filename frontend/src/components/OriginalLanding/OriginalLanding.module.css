@@ -1,0 +1,98 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: var(--space-12);
+  align-items: end;
+  padding-top: var(--space-16);
+}
+
+.heading {
+  max-width: 11ch;
+}
+
+.intro {
+  max-width: 30rem;
+}
+
+.lede {
+  font-size: var(--text-md);
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.how {
+  padding-top: var(--space-24);
+  padding-bottom: var(--space-16);
+}
+
+.howTitle {
+  margin-bottom: var(--space-8);
+}
+
+.steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.step {
+  padding: var(--space-6);
+  background: var(--surface);
+  clip-path: var(--cut-shape);
+}
+
+.stepNumber {
+  display: block;
+  font-size: var(--text-xl);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--blood);
+  margin-bottom: var(--space-4);
+}
+
+.stepText {
+  margin-top: var(--space-2);
+  color: var(--text-soft);
+}
+
+.closing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-8);
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-16);
+  border-top: 1px solid var(--line);
+}
+
+.closingText {
+  color: var(--text-faint);
+  max-width: 44ch;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    padding-top: var(--space-12);
+  }
+}
+
+@media (max-width: 640px) {
+  .how {
+    padding-top: var(--space-16);
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}

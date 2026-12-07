@@ -1,0 +1,52 @@
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.clickable {
+  align-items: flex-start;
+  text-align: left;
+  margin: calc(var(--space-2) * -1) calc(var(--space-3) * -1);
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 2px solid transparent;
+}
+
+.clickable:hover {
+  background: var(--surface-2);
+  border-bottom-color: currentColor;
+}
+
+.clickable:hover .label {
+  color: var(--text);
+}
+
+.value {
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-xl);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+}
+
+.blood {
+  color: var(--blood);
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.alive {
+  color: var(--alive);
+}

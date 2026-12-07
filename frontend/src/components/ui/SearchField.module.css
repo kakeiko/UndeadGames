@@ -1,0 +1,45 @@
+.field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 14rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.65rem 2.25rem 0.65rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--text-sm);
+}
+
+.input::placeholder {
+  color: var(--text-faint);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--blood);
+}
+
+/* Esconde o "x" nativo do navegador; usamos o nosso */
+.input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.clear {
+  position: absolute;
+  right: 0.5rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: grid;
+  place-items: center;
+  font-size: 1.1rem;
+  color: var(--text-faint);
+}
+
+.clear:hover {
+  color: var(--text);
+}

@@ -1,0 +1,69 @@
+:root {
+  /* ==========================================================================
+     SANGUE E OURO
+     Cada cor tem uma função. Não use as cores de acento como enfeite.
+     ========================================================================== */
+
+  /* Fundos */
+  --bg: #120c0e; /* página */
+  --surface: #1e1417; /* painéis, linhas em destaque */
+  --surface-2: #2a1c20; /* hover, trilho de barras */
+  --line: #3a272c; /* bordas e divisórias */
+
+  /* Pedra (lápides, coisas paradas) */
+  --stone: #33242a;
+  --stone-edge: #4a353c;
+
+  /* Texto */
+  --text: #f4ece8;
+  --text-soft: #c9b8b3;
+  --text-faint: #8e7a76;
+
+  /* Acentos com significado */
+  --blood: #ff3b55; /* ação principal e progresso */
+  --blood-deep: #b81e36; /* hover/pressionado da ação */
+  --blood-glow: rgba(255, 59, 85, 0.35);
+  --gold: #ffc845; /* SÓ platina */
+  --gold-glow: rgba(255, 200, 69, 0.3);
+  --alive: #59e38a; /* meta cumprida */
+
+  /* Tipografia
+     Títulos em Rajdhani (técnica, estilo HUD), sempre em caixa alta.
+     Texto e TODOS os números em Inter, com algarismos tabulares. */
+  --font-display: "Rajdhani", "Arial Narrow", sans-serif;
+  --font-body: "Inter Variable", "Inter", system-ui, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.75rem;
+  --text-xl: 2.5rem;
+  --text-hero: clamp(3rem, 7.5vw, 6rem);
+
+  /* Espaço (múltiplos de 4px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Forma: canto chanfrado de HUD para elementos interativos e painéis */
+  --cut: 10px;
+  --cut-shape: polygon(
+    0 0,
+    calc(100% - var(--cut)) 0,
+    100% var(--cut),
+    100% 100%,
+    var(--cut) 100%,
+    0 calc(100% - var(--cut))
+  );
+  --radius-stone: 999px 999px 0 0;
+
+  --page-width: 1160px;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

@@ -1,0 +1,143 @@
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+  transition: all var(--transition-smooth);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--border-active);
+  transition: background var(--transition-fast);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-active);
+  background: var(--bg-surface-elevated);
+}
+
+.card:hover::before {
+  background: var(--accent-spectral);
+  box-shadow: var(--accent-spectral-glow);
+}
+
+/* Estado Especial de Conclusão / Platinado */
+.card.completed {
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+.card.completed::before {
+  background: var(--accent-platinum);
+  box-shadow: var(--accent-platinum-glow);
+}
+
+.card.completed:hover {
+  box-shadow: var(--shadow-glow-platinum), var(--shadow-card);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.gameInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.gameTitle {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-pure);
+  letter-spacing: 0.03em;
+}
+
+.pointsBadge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-platinum);
+  background: var(--accent-platinum-dim);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-xs);
+  display: inline-block;
+  align-self: flex-start;
+}
+
+.statusBadge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.card.completed .statusBadge {
+  background: var(--accent-platinum-dim);
+  border-color: rgba(245, 158, 11, 0.4);
+  color: var(--accent-platinum);
+}
+
+.progressSection {
+  margin-top: 1rem;
+}
+
+.progressHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.trophyCount {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.percentText {
+  font-weight: 700;
+  color: var(--text-pure);
+}
+
+.progressBarTrack {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-abyss);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progressBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-spectral) 0%, #34d399 100%);
+  border-radius: 999px;
+  transition: width 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: var(--accent-spectral-glow);
+}
+
+.card.completed .progressBarFill {
+  background: linear-gradient(90deg, var(--accent-platinum) 0%, #fbbf24 100%);
+  box-shadow: var(--accent-platinum-glow);
+}
+

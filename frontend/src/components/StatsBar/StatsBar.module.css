@@ -1,0 +1,54 @@
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6) var(--space-12);
+  margin-top: var(--space-8);
+  padding: var(--space-6) var(--space-8);
+  background: var(--surface);
+  clip-path: var(--cut-shape);
+  border-top: 2px solid var(--blood);
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.points {
+  margin-top: var(--space-1);
+  color: var(--text-faint);
+}
+
+.points strong {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.stats {
+  display: flex;
+  gap: var(--space-12);
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: var(--space-6);
+  }
+
+  .stats {
+    width: 100%;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+}
